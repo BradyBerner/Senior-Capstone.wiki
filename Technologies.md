@@ -2,4 +2,6 @@ I choose a great many technologies when implementing this project to stretch mys
 
 As for my front end I used the three biggest Javascript front end languages in the industry right now. React, Angular, and Vue, learning these languages was quite challenging as I typically prefer backend work however the experience was invaluable and I ended up being able to very directly compare and contrast the languages taking into account their advantages and disadvantages.
 
+In addition in order to further take advantage of the advantages provided by a Microservice architecture I used MongoDB as my database language to leverage the advantages of non-relational databases.
+
 Finally, as mentioned before it is my intention to eventually deploy this application to the cloud, in preparation for doing so I used Gauge and JUnit to create automated testing for my application's entire back-end. Gauge is a little known competitor to Cucumber runner that I feel improves upon the concept in various ways including having a more sensible markdown language for instantiating tests, and implementing various features that require extensive configuration in Cucumber seamlessly with simple changes to a configuration file. These automated tests will be added into the build pipeline to support DevOps once the application is deployed to the cloud.
