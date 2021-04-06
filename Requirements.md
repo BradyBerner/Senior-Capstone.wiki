@@ -1,0 +1,7 @@
+At the beginning of this project I intended to implement a large amount of functionality up front such as: random chatting, friends lists, black lists, message encryption, and more. However, as I've mentioned before my focus shifted to furthering myself while I still had the time as a student. When I made this shift in focus I moved many of these more complex requirements out of scope in favor of implementing my basic functionality such as users registering and logging in, starting conversations, and of course sending, editing, and deleting messages.
+
+As for non-functional requirements my biggest concern was uptime. As I have implemented my project using a Microservice based architecture I wanted to take full advantage of the architecture's ability to scale and fail-safe. Due to my shift in focus I did not end up deploying the application to the cloud during my time working on it as a student however I created everything with that eventual intention. When doing this my goal will remain maintaining a 90% uptime and should the application be successful I would like to further expand on that number of nines to possibly even 3 or 4.
+
+Below is my current plan for my eventual deployment to the cloud via AWS.
+
+![](https://i.imgur.com/4GaDruN.png)
